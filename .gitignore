@@ -1,0 +1,41 @@
+# CV Files (personal documents - do not commit)
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Temporary files
+*.tmp
+*.log
+*.cache
+
+# Node modules (if any)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build files (if any)
+dist/
+build/
+*.min.js
+*.min.css
+
+# Personal notes/documentation (not needed in repo)
+about.txt
+CV-FILES-README.md
+
+# Screenshots folder (not needed if empty)
+screenshots/README.md
+
